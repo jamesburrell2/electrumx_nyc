@@ -2222,6 +2222,7 @@ class Newyorkcoin(AuxPowMixin, Coin):
     P2PKH_VERBYTE = bytes.fromhex("3c")
     P2SH_VERBYTES = (bytes.fromhex("16"),)
     WIF_BYTE = bytes.fromhex("bc")
+    DESERIALIZER = lib_tx.DeserializerAuxPowSegWit
     GENESIS_HASH = ('5597f25c062a3038c7fd815fe46c67de'
                     'dfcb3c839fbc8e01ed4044540d08fe48')
     TX_COUNT = 16500000
